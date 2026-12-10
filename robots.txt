@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://perfect-restore.github.io/sitemap.xml
