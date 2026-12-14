@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://perfect-restore.github.io/sitemap.xml
+
+#DaumWebMasterTool:fe1fe44c1eb9c995e88644bff38d573eaafe2e1987239d096e003ce758a46681:1A5u7eMXIdHic+ydal5Maw==
