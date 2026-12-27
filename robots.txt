@@ -3,3 +3,4 @@ Allow: /
 Sitemap: https://perfect-restore.com/sitemap.xml
 
 #DaumWebMasterTool:fe1fe44c1eb9c995e88644bff38d573eaafe2e1987239d096e003ce758a46681:1A5u7eMXIdHic+ydal5Maw==
+#DaumWebMasterTool:39bc5546e04e3a7ffdd08e9d7bf5ee437a0f8b9119b5e13f2d4a62e75c35ec3b:zUJ7VI/RR32PAvbFe+atBQ==
