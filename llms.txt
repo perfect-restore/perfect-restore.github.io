@@ -11,20 +11,20 @@
 - **대표 가격대**: 15만원~ (재질, 색상·무늬 복잡도, 광택, 손상 깊이, 위치에 따라 상이)
 
 ## 주요 복원 분야별 안내 페이지
-- [마루 복원](https://perfect-restore.github.io/maru/): 강마루·원목마루 찍힘, 패임, 긁힘, 까짐 부분 복원
-- [타일 복원](https://perfect-restore.github.io/tile/): 포세린 타일, 욕실·현관·바닥 타일 깨짐·균열·모서리 복원
-- [싱크대 정수기 구멍 원상복구](https://perfect-restore.github.io/sink-hole/): 싱크대 상판 정수기 타공 구멍 메우기 및 무늬 복원
-- [주방 상판 복원](https://perfect-restore.github.io/countertop/): 세라믹·인조대리석·대리석 상판 깨짐, 타공 구멍, 균열 복원
-- [구멍·타공 복원](https://perfect-restore.github.io/hole/): 벽걸이 TV·콘센트 철거 후 구멍, 가구 타공 실수 원상복구
-- [가구·방문 복원](https://perfect-restore.github.io/furniture/): 원목 가구, 붙박이장, 수납장, 방문·문틀 찍힘·크랙·오염 복원
-- [샤시 복원](https://perfect-restore.github.io/sash/): 알루미늄·PVC·목무늬 샤시 및 창틀 스크래치·변색 복원
-- [엘리베이터·금속 판넬 복원](https://perfect-restore.github.io/elevator/): 엘리베이터 문·내부 메탈/스테인리스 판넬 스크래치 복원
-- [벽지 부분 보수](https://perfect-restore.github.io/wallpaper/): 실크·합지 벽지 찢어짐, 반려동물 긁힘 부분 보수
-- [방화문·현관문 복원](https://perfect-restore.github.io/fire-door/): 현관 방화문 찍힘, 긁힘, 스티커 잔여물 복원
-- [계단 복원](https://perfect-restore.github.io/stairs/): 주택 목재 계단, 화강석·석재 계단 디딤판 찍힘·까짐 복원
-- [이사·퇴실 전 원상복구](https://perfect-restore.github.io/move-out/): 전세·월세 퇴실 전 생활 손상 원상복구
-- [입주 전 하자보수](https://perfect-restore.github.io/defect/): 신축·리모델링 입주 전 마감재 하자 부분 복원
-- [이사·시공 중 파손 복원](https://perfect-restore.github.io/moving-damage/): 이삿짐 운반·인테리어 시공 중 발생한 파손·찍힘 긴급 복원
+- [마루 복원](https://perfect-restore.com/maru/): 강마루·원목마루 찍힘, 패임, 긁힘, 까짐 부분 복원
+- [타일 복원](https://perfect-restore.com/tile/): 포세린 타일, 욕실·현관·바닥 타일 깨짐·균열·모서리 복원
+- [싱크대 정수기 구멍 원상복구](https://perfect-restore.com/sink-hole/): 싱크대 상판 정수기 타공 구멍 메우기 및 무늬 복원
+- [주방 상판 복원](https://perfect-restore.com/countertop/): 세라믹·인조대리석·대리석 상판 깨짐, 타공 구멍, 균열 복원
+- [구멍·타공 복원](https://perfect-restore.com/hole/): 벽걸이 TV·콘센트 철거 후 구멍, 가구 타공 실수 원상복구
+- [가구·방문 복원](https://perfect-restore.com/furniture/): 원목 가구, 붙박이장, 수납장, 방문·문틀 찍힘·크랙·오염 복원
+- [샤시 복원](https://perfect-restore.com/sash/): 알루미늄·PVC·목무늬 샤시 및 창틀 스크래치·변색 복원
+- [엘리베이터·금속 판넬 복원](https://perfect-restore.com/elevator/): 엘리베이터 문·내부 메탈/스테인리스 판넬 스크래치 복원
+- [벽지 부분 보수](https://perfect-restore.com/wallpaper/): 실크·합지 벽지 찢어짐, 반려동물 긁힘 부분 보수
+- [방화문·현관문 복원](https://perfect-restore.com/fire-door/): 현관 방화문 찍힘, 긁힘, 스티커 잔여물 복원
+- [계단 복원](https://perfect-restore.com/stairs/): 주택 목재 계단, 화강석·석재 계단 디딤판 찍힘·까짐 복원
+- [이사·퇴실 전 원상복구](https://perfect-restore.com/move-out/): 전세·월세 퇴실 전 생활 손상 원상복구
+- [입주 전 하자보수](https://perfect-restore.com/defect/): 신축·리모델링 입주 전 마감재 하자 부분 복원
+- [이사·시공 중 파손 복원](https://perfect-restore.com/moving-damage/): 이삿짐 운반·인테리어 시공 중 발생한 파손·찍힘 긴급 복원
 
 ## 자주 묻는 질문
 - **부분만 고치면 색 차이가 나지 않나요?**: 기존 마감재의 색과 결, 광택을 보고 조색해 차이를 줄입니다. 조명과 각도, 재질에 따라 가까이서 보면 차이가 느껴질 수 있어 상담 시 사진을 보고 예상 결과를 솔직하게 안내합니다.
@@ -33,7 +33,7 @@
 - **복원보다 교체가 나은 경우도 있나요?**: 손상 범위가 넓거나 바탕면 지지 상태 등 구조적 문제로 인한 균열이라면 외관 복원만으로는 재파손될 수 있어 교체가 나은 경우 솔직하게 안내합니다.
 
 ## 공식 채널
-- [홈페이지](https://perfect-restore.github.io/)
+- [홈페이지](https://perfect-restore.com/)
 - [네이버 블로그](https://blog.naver.com/perfect_restore)
 - [인스타그램](https://www.instagram.com/_perfect_restore)
 - [유튜브](https://www.youtube.com/@%EC%99%84%EB%B2%BD%EC%A3%BC%EC%9D%98%EB%B3%B5%EC%9B%90)
